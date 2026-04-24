@@ -1,0 +1,24 @@
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# PlatformIO / build
+.pio/
+build/
+
+# Firmware-Dumps und Live-Logs (enthalten Gerätedaten, nicht publik)
+captures/*.bin
+captures/*.log
+captures/*.txt
+!captures/.gitkeep
+
+# Python-venv und generierte Sessions der Desktop-App
+desk/.venv/
+desk/__pycache__/
+desk/sessions/
+desk/**/__pycache__/
+
+# Editor-Backups
+*.swp
+*~
